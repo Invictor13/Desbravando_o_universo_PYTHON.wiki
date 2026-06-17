@@ -1,4 +1,4 @@
-### 📖 Sintaxe Básica
+### 📖 1) Sintaxe Básica
 * [🏠 Início](Home)
 * [1. Olá Mundo & Comentários](1.-Ola-Mundo-&-Comentarios)
 * [2. Variáveis & Tipos de Dados](2.-Variaveis-&-Tipos-de-Dados)
@@ -8,6 +8,7 @@
 * [6. Listas & Dicionários](6.-Listas-&-Dicionarios)
 
 ---
+### 2) 📖 Estrutura de Controle
 
 ### 🛠️ Prática
 * [💻 Desafio Final](Desafio-Final)
