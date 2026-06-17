@@ -1,6 +1,3 @@
-Welcome to the Desbravando_o_universo_PYTHON wiki!
-# 🐍 Portal de Estudos: Sintaxe Básica de Python
-
 ![Python Version](https://img.shields.io/badge/python-v3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Wiki Progress](https://img.shields.io/badge/Wiki-Em%20Constru%C3%A7%C3%A3o-orange?style=for-the-badge)
 
