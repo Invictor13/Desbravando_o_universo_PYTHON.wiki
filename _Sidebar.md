@@ -1,5 +1,4 @@
-### 🏠 [Início](Home)
-
+### 🏠 [Início]
 ---
 
 ### 📘 1) Sintaxe Básica
