@@ -1,70 +1,44 @@
-# 🛠️ Desafio Final: Gerenciador de Tarefas Acadêmicas
+# 🛠️ Hora da Prática: Mão no Código!
 
 ![Status](https://img.shields.io/badge/Desafio-Pr%C3%A1tico-orange?style=flat-square)
-![Dificuldade](https://img.shields.io/badge/Dificuldade-Iniciante-green?style=flat-square)
+![Ambiente](https://img.shields.io/badge/Espa%C3%A7o-Open--Source-blueviolet?style=flat-square)
 
-Parabéns por chegar até o fim da nossa trilha de Sintaxe Básica! Chegou a hora de consolidar tudo o que você aprendeu nas páginas anteriores (Variáveis, Condicionais, Loops, Listas e Dicionários) construindo um script real.
+Parabéns por concluir toda a trilha teórica de Sintaxe Básica de Python! A melhor forma de fixar o que você aprendeu sobre Variáveis, Condicionais, Loops e Estruturas de Dados é resolvendo problemas reais.
 
----
-
-## 📋 O Problema
-
-Você deve construir um programa em Python simulando um terminal interativo para gerenciar uma lista de tarefas ou atividades acadêmicas.
-
-### Requisitos do Sistema:
-1. **Menu Interativo (`while`):** O programa deve rodar continuamente exibindo um menu de opções até que o usuário digite a opção para sair.
-2. **Cadastro de Atividades (`dict` + `list`):** Cada atividade deve ser um dicionário contendo o `nome` da atividade e o `prazo` (ex: "Amanhã", "Próxima semana"). Essas atividades devem ser armazenadas dentro de uma lista principal.
-3. **Estrutura de Decisão (`if/elif/else`):** * Se o usuário escolher adicionar, o programa pede o nome e o prazo e insere na lista.
-   * Se escolher visualizar, o programa percorre a lista (`for`) e exibe todas as tarefas formatadas.
-   * Se escolher sair, o programa quebra o loop (`break`).
+Em vez de fazermos tudo por aqui, a nossa Wiki se conecta diretamente com os laboratórios do nosso repositório principal.
 
 ---
 
-## 💻 Código Base de Partida
+## 🎯 Seu Próximo Passo
 
-Você pode copiar o esqueleto abaixo e implementar as regras de negócio nos locais indicados por comentários:
+Para iniciar os seus testes e desafios de programação, siga as etapas abaixo direcionadas para as pastas oficiais do projeto:
 
-```python
-# Lista principal para armazenar os dicionários de tarefas
-tarefas = []
+### 1. Escolha o seu Desafio 📑
+Nossa pasta de projetos práticos contém enunciados preparados para testar sua lógica em níveis progressivos. Acesse o arquivo de desafios diretamente no repositório:
+👉 [Acessar a Lista de Desafios Oficiais](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO/blob/main/02_Projetos_Pr%C3%A1ticos/Desafios.md)
 
-while True:
-    print("\n=== GERENCIADOR DE TAREFAS ===")
-    print("1. Adicionar Tarefa")
-    print("2. Listar Tarefas")
-    print("3. Sair")
-    
-    opcao = input("Escolha uma opção: ")
-    
-    if opcao == "1":
-        nome = input("Nome da tarefa/atividade: ")
-        prazo = input("Prazo de entrega: ")
-        
-        # 💡 SEU CÓDIGO AQUI: Crie o dicionário e adicione (.append) na lista tarefas
-        
-    elif opcao == "2":
-        if len(tarefas) == 0:
-            print("\nNenhuma tarefa cadastrada ainda!")
-        else:
-            print("\n--- SUAS TAREFAS ---")
-            # 💡 SEU CÓDIGO AQUI: Faça um loop 'for' para exibir cada tarefa cadastrada
-            
-    elif opcao == "3":
-        print("Encerrando o gerenciador... Bons estudos!")
-        break
-    else:
-        print("Opção inválida! Tente novamente.")
+### 2. Entenda como Contribuir 🤝
+Como este é um ambiente Open-Source focado em comunidade, você pode e deve deixar suas soluções salvas no projeto! Antes de enviar seu código, leia o nosso guia de boas práticas na pasta da comunidade para aprender a criar sua pasta personalizada:
+👉 [Ler as Instruções da Comunidade](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO/blob/main/03_Comunidade/Instrucoes_Comunidade.md)
+
+---
+
+## 🚀 Resumo do Fluxo de Trabalho
+
+```mermaid
+graph LR
+    A[Estudo na Wiki] --> B[Acessar a pasta de Desafios]
+    B --> C[Programar a solução no VS Code]
+    C --> D[Subir o código na pasta 03_Comunidade]
 ```
 
----
+1. Você lê a teoria aqui na Wiki.
+2. Abre o arquivo de **Desafios** no repositório.
+3. Cria a sua pasta com seu nome de usuário dentro de `03_Comunidade/`.
+4. Envia o seu código via Pull Request!
 
-## 🤝 Como Enviar sua Resolução (Open-Source)
-
-Não guarde o código só para você! Como nosso repositório é focado em comunidade, siga os passos abaixo para registrar sua resposta:
-
-1. Crie uma subpasta com o seu **nome de usuário do GitHub** dentro do diretório `03_Comunidade/` do repositório principal.
-2. Salve seu script dentro dela com o nome `desafio_sintaxe.py`.
-3. Faça o envio via Pull Request para que seu gabarito fique registrado na nossa galeria de desenvolvedores!
+> [!TIP]
+> Se encontrar qualquer problema, comportamento estranho nos códigos ou quiser sugerir uma melhoria no material, sinta-se livre para abrir uma **Issue** usando nossos templates personalizados de Bug ou Implementação!
 
 ---
 [⬅️ Voltar para a Aula 6: Listas & Dicionários](6.-Listas-&-Dicionarios) | [🏠 Ir para a Página Inicial](Home)
