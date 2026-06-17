@@ -1,5 +1,4 @@
-### 📖 Conteúdo da Aula
-
+### 📖 Sintaxe Básica
 * [🏠 Início](Home)
 * [1. Olá Mundo & Comentários](1.-Ola-Mundo-&-Comentarios)
 * [2. Variáveis & Tipos de Dados](2.-Variaveis-&-Tipos-de-Dados)
