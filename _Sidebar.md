@@ -1,4 +1,5 @@
-### 🏠 [Início]
+### 🏠 [Início](Home)
+
 ---
 
 ### 📘 1) Sintaxe Básica
@@ -14,7 +15,7 @@
 
 ---
 
-### 📗 3) Estruturas de Dados Básicas
+### 📗 3) Estruturas de Dados
 * [6. Listas & Dicionários](6.-Listas-&-Dicionarios)
 
 ---
