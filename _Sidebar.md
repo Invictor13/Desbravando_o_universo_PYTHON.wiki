@@ -8,7 +8,7 @@
 
 ▪️ [1.3 Operadores](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Sintaxe-Basica#13)
 
-▪️ [2.1 Condicionais](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Estruturas-de-Controle#21)
+▪️ [2.1 Condicionais](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/3.-Identacao-&-Condicionais)
 
 ▪️ [2.2 Loops](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Estruturas-de-Controle#22)
 
