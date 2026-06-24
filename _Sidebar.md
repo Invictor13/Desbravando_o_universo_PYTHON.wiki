@@ -1,4 +1,4 @@
-🏠 **[Início](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki)**
+🏠 **[Início](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/%F0%9F%90%8D-Portal-de-Estudos:-Sintaxe-B%C3%A1sica-de-Python)**
 
 **📦 01: Fundamentos**
 
