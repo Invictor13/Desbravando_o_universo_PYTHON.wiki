@@ -10,7 +10,7 @@
 
 ▪️ [2.1 Condicionais](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.1-.-Identacao-&-Condicionais)
 
-▪️ [2.2 Loops](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Estruturas-de-Controle#22)
+▪️ [2.2 Loops](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.2-Estruturas-de-Repeticao)
 
 ▪️ [3.1 Funções](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Funcoes-e-Escopo#31)
 
