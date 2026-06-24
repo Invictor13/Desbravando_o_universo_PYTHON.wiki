@@ -1,18 +1,29 @@
 🏠 **[Início](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki)**
 
 **📦 01: Fundamentos**
+
 ▪️ [1.1 Olá Mundo](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Sintaxe-Basica#11)
+
 ▪️ [1.2 Variáveis](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Sintaxe-Basica#12)
+
 ▪️ [1.3 Operadores](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Sintaxe-Basica#13)
+
 ▪️ [2.1 Condicionais](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Estruturas-de-Controle#21)
+
 ▪️ [2.2 Loops](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Estruturas-de-Controle#22)
+
 ▪️ [3.1 Funções](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Funcoes-e-Escopo#31)
+
 ▪️ [3.2 Escopo](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Funcoes-e-Escopo#32)
+
 ▪️ [4.1 Classes e Atributos](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/POO#41)
+
 ▪️ [4.2 Herança e Métodos](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/POO#42)
 
 **📚 02: Bibliotecas**
+
 ▪️ [5. Dados & Layout](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Bibliotecas)
 
 **🧪 03: Projetos Práticos**
+
 ▪️ [6. Desafios](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Projetos-Praticos)
