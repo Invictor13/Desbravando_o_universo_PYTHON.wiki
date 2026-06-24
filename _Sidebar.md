@@ -16,7 +16,7 @@
 
 ▪️ [3.1 Funções](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/3.1-Fun%C3%A7%C3%B5es)
 
-▪️ [3.2 Escopo](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Funcoes-e-Escopo#32)
+▪️ [3.2 Escopo](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/3.2-Escopo)
 
 ▪️ [4.1 Classes e Atributos](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/POO#41)
 
