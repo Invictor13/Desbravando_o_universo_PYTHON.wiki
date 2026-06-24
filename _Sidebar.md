@@ -14,7 +14,7 @@
 
 ▪️ [2.2 Loops](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.2-Estruturas-de-Repeticao)
 
-▪️ [3.1 Funções](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Funcoes-e-Escopo#31)
+▪️ [3.1 Funções](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/3.1-Fun%C3%A7%C3%B5es)
 
 ▪️ [3.2 Escopo](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Funcoes-e-Escopo#32)
 
