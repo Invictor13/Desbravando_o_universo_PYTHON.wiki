@@ -1,5 +1,3 @@
-# 🐍 Portal de Estudos: Sintaxe Básica de Python
-
 ![Python Version](https://img.shields.io/badge/python-v3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Wiki Progress](https://img.shields.io/badge/Wiki-Pronta-brightgreen?style=for-the-badge)
 [![Repo](https://img.shields.io/badge/Voltar_para-Reposit%C3%B3rio-ee1155?style=for-the-badge&logo=github)](https://github.com/Invictor13/Desbravando_o_universo_PYTHON)
