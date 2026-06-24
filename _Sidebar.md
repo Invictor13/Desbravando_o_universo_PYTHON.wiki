@@ -2,7 +2,7 @@
 
 **📦 01: Fundamentos**
 
-▪️ [1.1 Olá Mundo](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/1.-Ola-Mundo-&-Comentarios)
+▪️ [1.1 Olá Mundo](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/1.1-Ola-Mundo-&-Comentarios)
 
 ▪️ [1.2 Variáveis](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.-Variaveis-&-Tipos-de-Dados)
 
