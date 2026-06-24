@@ -8,6 +8,8 @@
 
 ▪️ [1.3 Operadores](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/1.3-Operadores)
 
+▪️ [1.4 Coleção de Dados] ()
+
 ▪️ [2.1 Condicionais](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.1-.-Identacao-&-Condicionais)
 
 ▪️ [2.2 Loops](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.2-Estruturas-de-Repeticao)
