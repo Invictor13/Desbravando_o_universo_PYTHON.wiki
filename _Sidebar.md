@@ -10,6 +10,8 @@
 
 ▪️ [1.4 Coleção de Dados](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/1.4-Cole%C3%A7%C3%A3o-de-Dados)
 
+▪️ [1.5 Manipulação de Dados](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/1.5-Manipula%C3%A7%C3%A3o-de-Dados)
+
 ▪️ [2.1 Condicionais](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.1-.-Identacao-&-Condicionais)
 
 ▪️ [2.2 Loops](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.2-Estruturas-de-Repeticao)
