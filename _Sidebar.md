@@ -6,7 +6,7 @@
 
 ▪️ [1.2 Variáveis](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/1.2-Variaveis-&-Tipos-de-Dados)
 
-▪️ [1.3 Operadores](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/Sintaxe-Basica#13)
+▪️ [1.3 Operadores](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/1.3-Operadores)
 
 ▪️ [2.1 Condicionais](https://github.com/Invictor13/Desbravando_o_universo_PYTHON/wiki/2.1-.-Identacao-&-Condicionais)
 
